@@ -15,7 +15,12 @@ const LanguageContext = createContext<LanguageContextValue>({
 })
 
 export function LanguageProvider({ children }: { children: React.ReactNode }) {
-  const [lang, setLang] = useState<Lang>('en')
+  const [lang, setLang] = useState<Lang>(() => {
+    if (typeof window !== 'undefined') {
+      return navigator.language.startsWith('ko') ? 'ko' : 'en'
+    }
+    return 'en'
+  })
   const toggle = () => setLang((prev) => (prev === 'en' ? 'ko' : 'en'))
   return (
     <LanguageContext.Provider value={{ lang, toggle }}>

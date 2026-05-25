@@ -17,7 +17,7 @@ export default function Hero() {
           <h1 className="text-5xl sm:text-7xl font-bold text-[#e6edf3] leading-tight mb-4">
             {h.name}
           </h1>
-          <p className="text-lg sm:text-xl font-mono text-[#8b949e] mb-6">
+          <p className="text-sm sm:text-lg font-mono text-[#8b949e] mb-6 break-words">
             {t(h.role, lang)}
           </p>
           <div className="flex flex-wrap gap-2 mb-8">

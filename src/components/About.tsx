@@ -15,7 +15,7 @@ export default function About() {
         <SectionHeading label="01" title={t(a.title, lang)} />
         <div className="mt-10 grid md:grid-cols-2 gap-12 items-start">
           <div className="flex flex-col gap-6">
-            <p className="text-[#8b949e] leading-8 whitespace-pre-line text-base">
+            <p className="text-[#8b949e] leading-8 whitespace-pre-line text-base break-words">
               {t(a.bio, lang)}
             </p>
             <div className="flex gap-3 overflow-x-auto pb-2 -mx-1 px-1">
@@ -33,7 +33,7 @@ export default function About() {
               ))}
             </div>
           </div>
-          <div className="bg-[#161b22] border border-[#30363d] rounded-lg p-6 font-mono text-sm">
+          <div className="bg-[#161b22] border border-[#30363d] rounded-lg p-6 font-mono text-sm overflow-hidden">
             <p className="text-[#58a6ff] mb-1">$ whoami</p>
             <p className="text-[#7ee787]">eunyoung-kim</p>
             <p className="text-[#58a6ff] mt-4 mb-1">$ location</p>
@@ -45,7 +45,7 @@ export default function About() {
             {lang === 'en' && (
               <>
                 <p className="text-[#58a6ff] mt-4 mb-1">$ work_auth</p>
-                <p className="text-[#e6edf3]">Authorized to work in the U.S. without sponsorship</p>
+                <p className="text-[#e6edf3] break-words">Authorized to work in the U.S. without sponsorship</p>
               </>
             )}
           </div>

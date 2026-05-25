@@ -35,7 +35,7 @@ export default function Education() {
                   <p className="font-mono text-[#7ee787] text-xs mt-1">GPA {item.gpa}</p>
                 </div>
               </div>
-              <p className="text-[#8b949e] text-sm leading-6 whitespace-pre-line">{t(item.notes, lang)}</p>
+              <p className="text-[#8b949e] text-sm leading-6 whitespace-pre-line break-words">{t(item.notes, lang)}</p>
             </div>
           ))}
 

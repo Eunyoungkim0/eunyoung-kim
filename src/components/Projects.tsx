@@ -95,7 +95,7 @@ export default function Projects() {
                   </svg>
                 </div>
 
-                <p className="text-[#8b949e] text-sm leading-6 flex-1 whitespace-pre-line">
+                <p className="text-[#8b949e] text-sm leading-6 flex-1 whitespace-pre-line break-words">
                   {t(item.description, lang)}
                 </p>
 
