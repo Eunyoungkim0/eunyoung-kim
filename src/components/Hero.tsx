@@ -40,6 +40,16 @@ export default function Hero() {
             >
               {t(h.contactBtn, lang)}
             </button>
+            <a
+              href="/resume_eunyoung_kim_kr.pdf"
+              download
+              className="flex items-center gap-2 px-6 py-3 border border-[#30363d] text-[#8b949e] font-semibold rounded text-sm hover:border-[#58a6ff]/50 hover:text-[#58a6ff] transition-colors"
+            >
+              <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
+                <path strokeLinecap="round" strokeLinejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+              </svg>
+              {lang === 'en' ? 'Resume (KR)' : '이력서 (KR)'}
+            </a>
           </div>
         </div>
         <div className="shrink-0">

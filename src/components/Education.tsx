@@ -3,14 +3,16 @@
 import { useLang } from '@/contexts/LanguageContext'
 import { content, t } from '@/data/content'
 import { SectionHeading } from './About'
+import { useFadeIn } from '@/hooks/useFadeIn'
 
 export default function Education() {
   const { lang } = useLang()
   const e = content.education
   const c = content.certifications
+  const { ref, visible } = useFadeIn()
 
   return (
-    <section id="education" className="py-24 px-6">
+    <section ref={ref} id="education" className={`py-24 px-6 fade-in ${visible ? 'visible' : ''}`}>
       <div className="max-w-6xl mx-auto">
         <SectionHeading label="03" title={t(e.title, lang)} />
         <div className="mt-10 flex flex-col gap-6">

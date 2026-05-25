@@ -11,6 +11,7 @@ const sections = [
   { id: 'experience', label: content.nav.experience },
   { id: 'projects', label: content.nav.projects },
   { id: 'hobbies', label: content.nav.hobbies },
+  { id: 'coverletter', label: content.nav.coverletter },
   { id: 'contact', label: content.nav.contact },
 ]
 

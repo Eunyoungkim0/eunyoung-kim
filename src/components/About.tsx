@@ -2,13 +2,15 @@
 
 import { useLang } from '@/contexts/LanguageContext'
 import { content, t } from '@/data/content'
+import { useFadeIn } from '@/hooks/useFadeIn'
 
 export default function About() {
   const { lang } = useLang()
   const a = content.about
+  const { ref, visible } = useFadeIn()
 
   return (
-    <section id="about" className="py-24 px-6">
+    <section ref={ref} id="about" className={`py-24 px-6 fade-in ${visible ? 'visible' : ''}`}>
       <div className="max-w-6xl mx-auto">
         <SectionHeading label="01" title={t(a.title, lang)} />
         <div className="mt-10 grid md:grid-cols-2 gap-12 items-start">
@@ -16,15 +18,19 @@ export default function About() {
             <p className="text-[#8b949e] leading-8 whitespace-pre-line text-base">
               {t(a.bio, lang)}
             </p>
-            <div>
-              <img
-                src="/eunyoung_1.jpg"
-                alt="UNC Charlotte Graduation"
-                className="w-full max-w-xs rounded-lg object-cover border border-[#30363d]"
-              />
-              <p className="font-mono text-[#8b949e] text-xs mt-2">
-                {lang === 'en' ? 'UNC Charlotte Graduation · May 2024' : 'UNC Charlotte 학부 졸업 · 2024년 5월'}
-              </p>
+            <div className="flex gap-3 overflow-x-auto pb-2 -mx-1 px-1">
+              {a.graduationPhotos.map((photo, i) => (
+                <div key={i} className="shrink-0">
+                  <img
+                    src={photo.src}
+                    alt={photo.caption.en}
+                    className="w-40 h-40 object-cover rounded-lg border border-[#30363d]"
+                  />
+                  <p className="font-mono text-[#8b949e] text-xs mt-1.5 max-w-[10rem]">
+                    {t(photo.caption, lang)}
+                  </p>
+                </div>
+              ))}
             </div>
           </div>
           <div className="bg-[#161b22] border border-[#30363d] rounded-lg p-6 font-mono text-sm">

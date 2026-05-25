@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { useLang } from '@/contexts/LanguageContext'
 import { content, t } from '@/data/content'
 import { SectionHeading } from './About'
+import { useFadeIn } from '@/hooks/useFadeIn'
 
 type Filter = 'all' | 'personal' | 'school'
 
@@ -17,6 +18,7 @@ export default function Projects() {
   const p = content.projects
   const [filter, setFilter] = useState<Filter>('all')
   const [videoModal, setVideoModal] = useState<string | null>(null)
+  const { ref: sectionRef, visible: sectionVisible } = useFadeIn()
 
   const filters: { key: Filter; label: { en: string; ko: string } }[] = [
     { key: 'all', label: p.filterAll },
@@ -29,7 +31,7 @@ export default function Projects() {
   )
 
   return (
-    <section id="projects" className="py-24 px-6">
+    <section ref={sectionRef} id="projects" className={`py-24 px-6 fade-in ${sectionVisible ? 'visible' : ''}`}>
       <div className="max-w-6xl mx-auto">
         <SectionHeading label="05" title={t(p.title, lang)} />
 
@@ -131,6 +133,19 @@ export default function Projects() {
                         <path strokeLinecap="round" strokeLinejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
                       </svg>
                       Live
+                    </a>
+                  )}
+                  {('docs' in item) && (item as { docs?: string }).docs && (
+                    <a
+                      href={(item as { docs: string }).docs}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-1.5 text-xs font-mono text-[#8b949e] hover:text-[#58a6ff] transition-colors"
+                    >
+                      <svg className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
+                        <path strokeLinecap="round" strokeLinejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                      </svg>
+                      Docs
                     </a>
                   )}
                   {item.github && (

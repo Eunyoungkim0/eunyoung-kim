@@ -15,7 +15,20 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Eunyoung Kim — Portfolio",
-  description: "Software Engineer portfolio of Eunyoung Kim",
+  description: "Software Engineer portfolio of Eunyoung Kim. Full-stack developer with experience in NLP, data engineering, and web development.",
+  openGraph: {
+    title: "Eunyoung Kim — Portfolio",
+    description: "Software Engineer portfolio of Eunyoung Kim. Full-stack developer with experience in NLP, data engineering, and web development.",
+    url: "https://eunyoung-kim.vercel.app",
+    siteName: "Eunyoung Kim",
+    locale: "en_US",
+    type: "website",
+  },
+  twitter: {
+    card: "summary",
+    title: "Eunyoung Kim — Portfolio",
+    description: "Software Engineer portfolio of Eunyoung Kim.",
+  },
 };
 
 export default function RootLayout({
