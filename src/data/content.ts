@@ -14,14 +14,19 @@ export const content = {
     greeting: { en: 'Hi, I\'m', ko: '안녕하세요,' },
     name: 'Eunyoung Kim',
     role: {
-      en: 'Software Engineer',
-      ko: '소프트웨어 엔지니어',
+      en: 'Software Engineer · Data Engineer',
+      ko: '소프트웨어 엔지니어 · 데이터 엔지니어',
     },
+    keywords: [
+      { en: 'Full-Stack', ko: '풀스택' },
+      { en: 'NLP / ML', ko: 'NLP / ML' },
+      { en: 'Data Analysis', ko: '데이터 분석' },
+    ],
     tagline: {
-      en: 'Building things people love, one commit at a time.',
-      ko: '사람들이 사랑하는 것을 만듭니다, 한 커밋씩.',
+      en: 'I love building what people need.',
+      ko: '사람들에게 필요한 것을 만드는 것을 사랑합니다.',
     },
-    cta: { en: 'View My Work', ko: '작업 보기' },
+    cta: { en: 'View Projects', ko: '프로젝트 보기' },
     contactBtn: { en: 'Get In Touch', ko: '연락하기' },
   },
 
@@ -35,18 +40,20 @@ export const content = {
       { src: '/graduate_pictures.JPG', caption: { en: 'Graduation Day', ko: '졸업식 날' } },
     ],
     bio: {
-      en: `I'm a software engineer passionate about building products that make a real difference.
-I enjoy working across the full stack — from crafting clean UI to designing robust backend systems.
+      en: `I'm a software engineer passionate about building products that make a real difference. I enjoy turning real-world problems into practical software solutions that help people work and communicate more efficiently.
 
-I love learning new things, and I love re-learning things I thought I already knew — because I believe I can always be wrong. That mindset keeps me curious and grounded.
+I love learning new things, and I love re-learning things I thought I already knew because I believe I can always be wrong. That mindset keeps me curious and grounded.
 
-I'm diligent, consistent, and I genuinely enjoy automating repetitive work. If something can be done better with a script, I'll write the script.`,
-      ko: `저는 실질적인 차이를 만드는 제품 개발에 열정을 가진 소프트웨어 엔지니어입니다.
-클린한 UI 설계부터 견고한 백엔드 시스템 설계까지 풀스택 작업을 즐깁니다.
+I'm diligent, consistent, and I genuinely enjoy automating repetitive work. If something can be done better with a script, I'll write the script.
+
+Outside of work, I like spending time with cats and dogs.`,
+      ko: `저는 실질적인 차이를 만드는 제품 개발에 열정을 가진 소프트웨어 엔지니어입니다. 현실의 문제를 실용적인 소프트웨어로 풀어내는 것, 그리고 그 결과가 사람들이 더 효율적으로 일하고 소통하는 데 도움이 되는 것을 즐깁니다.
 
 새로운 것을 배우는 것도 좋아하고, 이미 안다고 생각했던 것을 다시 배우는 것도 좋아합니다. 제가 항상 틀릴 수 있다고 생각하기 때문입니다. 그 생각이 저를 계속 겸손하고 호기심 있게 만들어줍니다.
 
-성실하고 꾸준하며, 반복적인 일을 자동화하는 것을 좋아합니다. 스크립트로 더 잘할 수 있는 일이 있다면, 스크립트를 작성합니다.`,
+성실하고 꾸준하며, 반복적인 일을 자동화하는 것을 좋아합니다. 스크립트로 더 잘할 수 있는 일이 있다면, 스크립트를 작성합니다.
+
+일 외에는 고양이, 강아지와 시간 보내는 걸 좋아합니다.`,
     },
   },
 
@@ -141,18 +148,22 @@ I'm diligent, consistent, and I genuinely enjoy automating repetitive work. If s
         role: { en: 'Software Developer', ko: '개발팀 사원' },
         period: { en: 'Nov 2025 – Feb 2026', ko: '2025년 11월 – 2026년 2월' },
         location: { en: 'South Korea · On-site', ko: '한국 · 현장근무' },
+        summary: {
+          en: 'Integrated National Health Insurance Service data into the company\'s health API platform — working across both frontend and backend to deliver a new data-driven feature.',
+          ko: '국민건강보험공단 데이터를 회사 건강 API 서비스에 통합하는 신규 기능 개발에 프론트·백엔드를 아우르며 기여했습니다.',
+        },
         bullets: {
           en: [
-            'Developed a feature to collect health prediction data from the National Health Insurance Service using the company\'s API service and Playwright-based web scraping; processed results into JSON responses.',
-            'Built a Svelte frontend and Python FastAPI backend; designed and implemented RESTful endpoints for health information integration.',
-            'Leveraged Claude Code across both projects to improve development productivity, code implementation, and refactoring.',
-            'Managed task progress and issues via Jira; collaborated through GitHub code reviews.',
+            'Built a Playwright-based web scraping pipeline to collect health prediction data and process results into structured JSON responses.',
+            'Developed a Svelte frontend and FastAPI backend; designed and implemented RESTful endpoints for health information integration.',
+            'Used Claude Code throughout both projects to accelerate development and improve code quality through refactoring.',
+            'Managed tasks and issues via Jira; collaborated through GitHub code reviews.',
           ],
           ko: [
-            '사각 API 서비스에 건강보험공단 데이터를 활용해 건강 예측 정보를 수집하는 기능을 개발했습니다. Playwright로 데이터를 추출하고 JSON 형태로 가공해 응답하는 기능을 구현했습니다.',
-            'Svelte 기반 프론트엔드와 Python FastAPI 기반 백엔드를 개발하고, RESTful 엔드포인트를 설계·구현하여 서비스 내 건강정보 연동 기능을 담당했습니다.',
-            '두 프로젝트 모두 Claude Code를 활용해 개발 생산성을 향상시키고 코드 구현 및 리팩토링 업무를 수행했습니다.',
-            'Jira로 업무 진행 상황과 이슈를 관리하고, GitHub 코드 리뷰 기반 협업을 수행했습니다.',
+            'Playwright 기반 웹 스크래핑으로 건강 예측 데이터를 수집하고 JSON 형태로 가공하는 파이프라인 구현.',
+            'Svelte 프론트엔드와 FastAPI 백엔드를 개발하고 건강정보 연동을 위한 RESTful 엔드포인트 설계·구현.',
+            'Claude Code를 활용해 개발 생산성 향상 및 리팩토링.',
+            'Jira로 업무·이슈 관리, GitHub 코드 리뷰 기반 협업.',
           ],
         },
         tech: ['Svelte', 'FastAPI', 'Python', 'Playwright', 'RESTful API', 'Jira', 'GitHub'],
@@ -163,19 +174,19 @@ I'm diligent, consistent, and I genuinely enjoy automating repetitive work. If s
         type: 'research' as const,
         period: { en: 'Aug 2024 – May 2025', ko: '2024년 8월 – 2025년 5월' },
         location: { en: 'Charlotte, NC, USA', ko: '미국 노스캐롤라이나주 샬럿' },
+        summary: {
+          en: 'Researched how to systematically analyze short student reflection texts — addressing the challenge of extracting meaningful patterns from unstructured educational data at scale.',
+          ko: '비구조화된 교육 데이터에서 의미 있는 패턴을 도출하기 위해 단문 학생 성찰 텍스트를 NLP 기법으로 분석·분류하는 연구를 수행했습니다.',
+        },
         bullets: {
           en: [
-            'Conducted experiments to group and classify student challenges in a Software Engineering course using NLP techniques.',
-            'Manually annotated student survey data to create labels for supervised learning.',
-            'Collaborated with researchers to discuss labeling criteria and construct a consensus dataset.',
-            'Compared unsupervised clustering (K-Means, Spectral Clustering, Affinity Propagation) with supervised BERT-based models (BERT, DistilBERT).',
+            'Manually annotated student survey data to build a labeled dataset; collaborated with researchers to establish consensus labeling criteria.',
+            'Compared unsupervised clustering (K-Means, Spectral Clustering, Affinity Propagation) with supervised BERT-based models (BERT, DistilBERT) to identify the most effective approach.',
             'Thesis: "A Comparative Study of Clustering and BERT-Based Classification Methods for Short-Text Reflections Analysis"',
           ],
           ko: [
-            'NLP 기법을 활용해 소프트웨어 공학 수업 학생들의 어려움을 그룹화하고 분류하는 실험을 수행했습니다.',
-            '지도 학습을 위한 레이블 생성을 위해 학생 설문 데이터를 직접 어노테이션했습니다.',
-            '연구원들과 협력하여 레이블링 기준을 논의하고 합의 데이터셋을 구축했습니다.',
-            '비지도 클러스터링(K-Means, Spectral Clustering, Affinity Propagation)과 BERT 기반 지도 분류(BERT, DistilBERT)의 성능을 비교했습니다.',
+            '학생 설문 데이터를 직접 어노테이션하여 레이블 데이터셋 구축, 연구원들과 합의 기준 수립.',
+            '비지도 클러스터링(K-Means, Spectral Clustering, Affinity Propagation)과 BERT 기반 지도 분류(BERT, DistilBERT) 비교를 통해 최적 방법론 탐색.',
             '졸업논문: "단문 성찰 분석을 위한 클러스터링과 BERT 기반 분류 방법의 비교 연구"',
           ],
         },
@@ -186,16 +197,20 @@ I'm diligent, consistent, and I genuinely enjoy automating repetitive work. If s
         role: { en: 'Teaching Assistant – Software Engineering', ko: '조교 – 소프트웨어 공학' },
         period: { en: 'Aug 2024 – May 2025 · Fall 2024 & Spring 2025', ko: '2024년 8월 – 2025년 5월 · Fall 2024 & Spring 2025' },
         location: { en: 'Charlotte, NC, USA', ko: '미국 노스캐롤라이나주 샬럿' },
+        summary: {
+          en: 'Supported students in a Software Engineering course — bridging the gap between lecture content and practical coding challenges.',
+          ko: '소프트웨어 공학 수업에서 강의 내용과 실습 사이의 간극을 좁히며 학생들의 학습을 지원했습니다.',
+        },
         bullets: {
           en: [
-            'Prepared and reviewed course materials; assisted students with troubleshooting and coding questions.',
+            'Assisted students with debugging and coding questions; prepared and reviewed course materials.',
             'Graded assignments and exams, and supervised exams.',
-            'Provided guidance and feedback to students on their challenges.',
+            'Provided individualized guidance and feedback to help students overcome challenges.',
           ],
           ko: [
-            '강의 자료를 준비·검토하고, 학생들의 문제 해결 및 코딩 질문을 지원했습니다.',
-            '과제 및 시험을 채점하고 시험을 감독했습니다.',
-            '학생들의 어려움에 대해 지도와 피드백을 제공했습니다.',
+            '디버깅 및 코딩 질문 지원, 강의 자료 준비·검토.',
+            '과제 및 시험 채점, 시험 감독.',
+            '학생 개인별 지도와 피드백으로 어려움 해소 지원.',
           ],
         },
         tech: ['Python', 'MySQL', 'FastAPI', 'GitHub', 'Linux', 'PyCharm'],
@@ -205,16 +220,18 @@ I'm diligent, consistent, and I genuinely enjoy automating repetitive work. If s
         role: { en: 'Program Developer · Freelance', ko: '프로그램 개발자 · 프리랜서' },
         period: { en: 'Aug 2019 – Jun 2020', ko: '2019년 8월 – 2020년 6월' },
         location: { en: 'South Korea · On-site', ko: '한국 · 현장근무' },
+        summary: {
+          en: 'Developed new lease contract features for NH NongHyup Bank\'s fixed asset system to meet IFRS 16 international accounting standards compliance requirements.',
+          ko: 'IFRS 16 국제회계기준 준수를 위해 NH농협은행 고정자산 시스템에 임대계약 처리 기능을 신규 개발했습니다.',
+        },
         bullets: {
           en: [
-            'Participated in the IFRS 16 (international accounting standards) application project for the NH NongHyup Bank fixed asset system.',
-            'Developed lease contract change and inquiry functions for 4 organizations using Pro*C backend logic and myBuilder (UI development tool).',
-            'Gained hands-on experience in financial business processes and data handling workflows.',
+            'Implemented lease contract change and inquiry functions for 4 organizations using Pro*C backend logic and myBuilder (UI development tool).',
+            'Gained hands-on experience in financial business processes and enterprise-level data handling workflows.',
           ],
           ko: [
-            'NH농협은행 고정자산 시스템 고도화 프로젝트에 이은 IFRS 16(국제회계기준) 적용 프로젝트에 참여했습니다.',
-            'Pro*C 기반 백엔드 로직과 myBuilder(UI 개발 도구) 기반 화면 기능을 구현하며 4개 조직의 임대계약 변경 및 조회 기능을 개발했습니다.',
-            '금융 업무 프로세스 및 데이터 처리 흐름을 이해하고 실무 개발 경험을 쌓았습니다.',
+            'Pro*C 기반 백엔드 로직과 myBuilder(UI 개발 도구)를 활용해 4개 조직의 임대계약 변경·조회 기능 개발.',
+            '금융 업무 프로세스 및 엔터프라이즈 데이터 처리 흐름 실무 경험.',
           ],
         },
         tech: ['Pro*C', 'myBuilder', 'Linux', 'Oracle'],
@@ -224,18 +241,20 @@ I'm diligent, consistent, and I genuinely enjoy automating repetitive work. If s
         role: { en: 'Program Developer · Full-time', ko: '프로그램 개발자 · 정규직' },
         period: { en: 'Sep 2018 – May 2019', ko: '2018년 9월 – 2019년 5월' },
         location: { en: 'South Korea · On-site', ko: '한국 · 현장근무' },
+        summary: {
+          en: 'Contributed to a large-scale database migration of NH NongHyup Bank\'s fixed asset system from Informix to Tibero — requiring robust ETL pipeline design to ensure data integrity across the transition.',
+          ko: 'NH농협은행 고정자산 시스템의 Informix → Tibero 대규모 데이터베이스 전환에 참여하여 데이터 정합성을 보장하는 ETL 파이프라인 설계를 담당했습니다.',
+        },
         bullets: {
           en: [
-            'Participated in the NH NongHyup Bank fixed asset system upgrade project, migrating from Informix to Tibero database.',
-            'Designed and implemented ETL shell scripts for data extraction, transformation, and loading, achieving a 20% reduction in conversion time.',
-            'Handled pre-processing and testing for varying data formats.',
+            'Designed and implemented ETL shell scripts for data extraction, transformation, and loading — reducing conversion time by ~20%.',
+            'Handled pre-processing and testing for varying data formats across business units.',
             'Designed and managed database schemas using ERwin Data Modeler, overseeing ~50 tables per business unit.',
           ],
           ko: [
-            'NH농협은행 고정자산 시스템 고도화 프로젝트에 참여하여 Informix 기반 데이터베이스를 Tibero 데이터베이스로 전환하는 업무를 수행했습니다.',
-            '데이터 추출, 변환, 적재 과정을 자동화하기 위한 Shell 스크립트를 설계·구현하여 데이터 전환 시간을 약 20% 단축했습니다.',
-            '다양한 데이터 형식에 대한 처리 및 테스트를 수행했습니다.',
-            'ERwin Data Modeler를 활용해 사업체별 약 50개의 테이블을 관리하며 데이터베이스 스키마를 설계·운영했습니다.',
+            '데이터 추출·변환·적재 Shell 스크립트 설계·구현으로 데이터 전환 시간 약 20% 단축.',
+            '다양한 데이터 형식 전처리 및 테스트 수행.',
+            'ERwin Data Modeler로 사업체별 약 50개 테이블 스키마 설계·관리.',
           ],
         },
         tech: ['Linux', 'Shell scripting', 'UNIX', 'Tibero', 'Informix', 'ERwin'],
@@ -245,18 +264,20 @@ I'm diligent, consistent, and I genuinely enjoy automating repetitive work. If s
         role: { en: 'Program Developer · Full-time', ko: '프로그램 개발자 · 정규직' },
         period: { en: 'Jan 2015 – Jun 2015', ko: '2015년 1월 – 2015년 6월' },
         location: { en: 'South Korea · On-site', ko: '한국 · 현장근무' },
+        summary: {
+          en: 'Participated in the Hana-Foreign Exchange Card merger project — converting and validating large volumes of financial data to ensure a stable production launch.',
+          ko: '하나외환카드 합병 프로젝트에 참여하여 대량의 금융 데이터 전환·검증을 통해 안정적인 오픈을 지원했습니다.',
+        },
         bullets: {
           en: [
-            'Participated in the Hana-Foreign Exchange Card merger project, converting Foreign Exchange Card data to match the Hana Card database structure.',
-            'Implemented data extraction, transformation, and loading processes using shell scripts.',
-            'Wrote CTL files based on table schemas; monitored batch execution and analyzed and resolved errors.',
+            'Implemented ETL processes using shell scripts to convert Foreign Exchange Card data to match Hana Card\'s database structure.',
+            'Wrote CTL files based on table schemas; monitored batch execution and resolved errors.',
             'Performed repeated pre-launch testing and data validation to ensure data integrity.',
           ],
           ko: [
-            '하나외환카드 합병 프로젝트에 참여하여 외환카드 데이터를 하나카드 데이터베이스 구조에 맞게 전환하는 업무를 수행했습니다.',
-            'Shell 스크립트를 활용해 데이터 추출, 변환, 적재 프로세스를 구현했습니다.',
-            '테이블 스키마 기반 CTL 파일을 작성하고, 배치 실행 및 모니터링 과정에서 발생한 오류를 분석·조치했습니다.',
-            '오픈 전 반복 테스트 및 데이터 검증 작업을 수행하며 데이터 정합성을 확인했습니다.',
+            'Shell 스크립트로 외환카드 데이터를 하나카드 DB 구조에 맞게 추출·변환·적재.',
+            '테이블 스키마 기반 CTL 파일 작성, 배치 실행 모니터링 및 오류 분석·조치.',
+            '오픈 전 반복 테스트 및 데이터 검증으로 정합성 확보.',
           ],
         },
         tech: ['Linux', 'Shell scripting', 'ETL'],
@@ -276,8 +297,8 @@ I'm diligent, consistent, and I genuinely enjoy automating repetitive work. If s
         type: 'personal' as const,
         period: { en: 'May 2026 – Present', ko: '2026년 5월 – 진행 중' },
         description: {
-          en: 'Ground-up rebuild of nextlevelvalet.com — replacing a legacy WordPress site with a custom Next.js application.\n\nBuilt a full public marketing site across 4 Texas markets plus a protected admin dashboard covering quotes, blog (TipTap editor), clients, staff, reviews, and traffic analytics.\n\nIncludes 301 redirects for all legacy WordPress URLs, dynamic sitemap, and OpenGraph metadata.',
-          ko: 'nextlevelvalet.com의 WordPress 레거시 사이트를 Next.js로 완전 재구축했습니다.\n\n텍사스 4개 지역 마케팅 페이지와 견적 관리, 블로그 에디터(TipTap), 클라이언트, 직원, 리뷰, 트래픽 분석을 포함한 관리자 대시보드를 개발했습니다.\n\n기존 WordPress URL 301 리다이렉트, 동적 사이트맵, OpenGraph 메타데이터도 구현했습니다.',
+          en: 'Previously, the website was managed externally through WordPress and third-party service providers.\n\nRedesigned and extended the existing website into a custom internal management system to improve operational efficiency and reduce dependency on third-party administration services.\n\n· Developed an admin dashboard for quote management and client/staff administration\n· Implemented a blog editor using TipTap for content management\n· Added review and feedback management features\n· Integrated traffic analytics for monitoring site performance\n· Improved overall workflow by centralizing previously outsourced operations\n\nPlanned enhancements:\n· QuickBooks integration to automate sales and financial tracking\n· Calendar-based scheduling system to streamline private event booking\n· CRM-style workflow automation to improve the private event sales process',
+          ko: '기존에는 WordPress와 외부 서비스 업체를 통해 웹사이트를 관리했습니다.\n\n기존 사이트를 커스텀 내부 관리 시스템으로 재설계·확장하여 운영 효율을 높이고 외부 관리 서비스 의존도를 줄였습니다.\n\n· 견적 관리 및 클라이언트·직원 관리를 위한 관리자 대시보드 개발\n· TipTap 기반 블로그 에디터로 콘텐츠 관리 기능 구현\n· 리뷰 및 피드백 관리 기능 추가\n· 사이트 성능 모니터링을 위한 트래픽 분석 통합\n· 기존에 외부에 위탁하던 운영 업무를 중앙화하여 전반적인 워크플로우 개선\n\n향후 개선 계획:\n· QuickBooks 연동으로 매출 및 재무 추적 자동화\n· 캘린더 기반 예약 시스템으로 프라이빗 이벤트 예약 프로세스 간소화\n· CRM 스타일 워크플로우 자동화로 영업 프로세스 개선',
         },
         tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase', 'PostgreSQL', 'Resend', 'Cloudflare Turnstile', 'TipTap', 'Recharts', 'Vercel'],
         github: 'https://github.com/Eunyoungkim0/nextlevelvalet',
@@ -292,8 +313,8 @@ I'm diligent, consistent, and I genuinely enjoy automating repetitive work. If s
         course: { en: 'ITCS 5122 Visual Analytics · UNC Charlotte', ko: 'ITCS 5122 시각적 분석 · UNC Charlotte' },
         period: { en: 'Mar 2025 – May 2025', ko: '2025년 3월 – 2025년 5월' },
         description: {
-          en: 'An interactive visual analytics dashboard exploring correlations between sleep health and lifestyle factors.\n\nBuilt with Streamlit, it lets users discover data-driven insights through dynamic charts and includes a sleep quality prediction feature powered by OpenAI.\n\n※ The live demo is deployed but the OpenAI API key has expired — some features may not work.',
-          ko: '수면 건강과 생활 습관 간의 상관관계를 탐색하는 인터랙티브 시각화 대시보드입니다.\n\nStreamlit으로 구현하여 동적 차트를 통해 데이터 기반 인사이트를 탐색할 수 있으며, OpenAI 기반 수면 품질 예측 기능도 포함했습니다.\n\n※ 데모는 배포되어 있으나 OpenAI API 키 만료로 일부 기능이 동작하지 않을 수 있습니다.',
+          en: 'Built an interactive visual analytics dashboard to help users explore correlations between sleep health and lifestyle factors through data-driven insights.\n\n· Designed dynamic charts to visualize relationships across sleep quality, stress, BMI, and other lifestyle variables\n· Integrated an OpenAI-powered sleep quality prediction feature based on user input\n· Applied machine learning models (Scikit-learn) to uncover patterns in the dataset\n\n※ Live demo deployed; OpenAI API key has expired — prediction feature may be unavailable.',
+          ko: '수면 건강과 생활 습관 간의 상관관계를 데이터 기반으로 탐색할 수 있는 인터랙티브 시각화 대시보드를 개발했습니다.\n\n· 수면 품질, 스트레스, BMI 등 변수 간 관계를 시각화하는 동적 차트 설계\n· OpenAI 기반 수면 품질 예측 기능 통합\n· Scikit-learn 머신러닝 모델로 데이터 패턴 분석\n\n※ 데모는 배포되어 있으나 OpenAI API 키 만료로 예측 기능이 동작하지 않을 수 있습니다.',
         },
         tech: ['Python', 'Streamlit', 'Pandas', 'Scikit-learn', 'Jupyter Notebook'],
         github: 'https://github.com/Eunyoungkim0/visual_analytics_project',
@@ -308,8 +329,8 @@ I'm diligent, consistent, and I genuinely enjoy automating repetitive work. If s
         period: { en: 'Aug 2024 – May 2025', ko: '2024년 8월 – 2025년 5월' },
         docs: 'https://docs.google.com/presentation/d/1RFX3WOgC5PLKSR3sPJ5gzLqkwO08ph03ei7Joqhtgt8/edit?usp=sharing',
         description: {
-          en: 'A Streamlit application for NLP-based analysis and clustering of student reflection data.\n\nSupports comparison of various Transformer embeddings (BERT, SBERT, RoBERTa, DistilBERT) and clustering algorithms (K-Means, Spectral Clustering, Affinity Propagation).\n\nIncludes BERT-based classification model fine-tuning with k-fold cross-validation, and automatic visualization of evaluation metrics including Silhouette Score, NMI, Purity, F1 Score, and confusion matrices.',
-          ko: 'NLP 기반 학생 성찰 데이터 분석 및 클러스터링 연구를 위한 Streamlit 애플리케이션입니다.\n\n다양한 Transformer 임베딩(BERT, SBERT, RoBERTa, DistilBERT)과 클러스터링 알고리즘(K-Means, Spectral Clustering, Affinity Propagation)을 비교 분석할 수 있도록 구현했습니다.\n\nBERT 기반 분류 모델 파인튜닝 및 k-fold 교차검증 기능을 포함했으며, Silhouette Score, NMI, Purity, F1 Score, 혼동 행렬 등 다양한 평가 지표를 자동 시각화하도록 설계했습니다.',
+          en: 'Developed a research tool to support NLP-based analysis of student reflection text, addressing the challenge of systematically evaluating open-ended written responses at scale.\n\n· Compared multiple Transformer embeddings (BERT, SBERT, RoBERTa, DistilBERT) and clustering algorithms (K-Means, Spectral Clustering, Affinity Propagation) to identify optimal configurations\n· Fine-tuned a BERT-based classification model with k-fold cross-validation\n· Automated evaluation metric visualization including Silhouette Score, NMI, Purity, F1 Score, and confusion matrices',
+          ko: '대규모 자유 형식 학생 성찰 텍스트를 체계적으로 분석하기 위한 NLP 기반 연구 도구를 개발했습니다.\n\n· 다양한 Transformer 임베딩(BERT, SBERT, RoBERTa, DistilBERT)과 클러스터링 알고리즘(K-Means, Spectral Clustering, Affinity Propagation) 비교 분석으로 최적 구성 탐색\n· BERT 기반 분류 모델 파인튜닝 및 k-fold 교차검증 구현\n· Silhouette Score, NMI, Purity, F1 Score, 혼동 행렬 등 평가 지표 자동 시각화',
         },
         tech: ['Python', 'Streamlit', 'BERT', 'RoBERTa', 'DistilBERT', 'Sentence Transformers', 'Scikit-learn', 'Pandas', 'Matplotlib', 'Seaborn', 'PyTorch'],
         github: 'https://github.com/Eunyoungkim0/student_reflection_analysis',
@@ -323,8 +344,8 @@ I'm diligent, consistent, and I genuinely enjoy automating repetitive work. If s
         course: { en: 'ITCS 3162 Introduction to Data Mining · UNC Charlotte', ko: 'ITCS 3162 데이터 마이닝 입문 · UNC Charlotte' },
         period: { en: 'Feb 2024 – May 2024', ko: '2024년 2월 – 2024년 5월' },
         description: {
-          en: 'A collection of projects analyzing real-world datasets using various data mining techniques.\n\nEDA — Analyzed purchasing patterns and consumption trends by time of day and season using NYC coffee shop customer data.\n\nClassification — Explored correlations between music preferences and self-reported mental health indicators, and predicted patterns using a classification model.\n\nRegression — Built a used car price prediction model using linear regression based on variables including model, year, mileage, color, accident history, and number of prior owners.\n\nClustering — Segmented customer personality types using demographic data and analyzed product preference and shopping channel patterns.',
-          ko: '다양한 데이터 마이닝 기법을 활용해 실제 데이터셋을 분석한 프로젝트 모음입니다.\n\n탐색적 데이터 분석(EDA) — 뉴욕 커피 매장 고객 데이터를 기반으로 시간대 및 계절에 따른 구매 패턴과 소비 트렌드를 분석했습니다.\n\n분류(Classification) — 음악 취향과 자가 보고 정신건강 지표 간의 상관관계를 분석하고, 분류 모델을 활용해 패턴을 예측했습니다.\n\n회귀(Regression) — 선형 회귀 모델을 사용하여 차종, 연식, 주행거리, 색상, 사고 이력, 소유자 수 등의 변수 기반 중고차 가격 예측 모델을 구현했습니다.\n\n클러스터링(Clustering) — 인구통계 데이터를 활용해 고객 성격 유형을 세분화하고, 상품 선호도 및 구매 채널 패턴을 분석했습니다.',
+          en: 'Applied data mining techniques to answer real-world analytical questions across four domains, each using a different dataset and methodology.\n\n· EDA — Identified purchasing patterns and seasonal trends from NYC coffee shop customer data\n· Classification — Predicted mental health indicators from music preference data using a classification model\n· Regression — Built a used car price prediction model using linear regression across variables including model, year, mileage, and accident history\n· Clustering — Segmented customer personality types from demographic data and analyzed product preference and shopping channel behavior',
+          ko: '다양한 데이터 마이닝 기법을 활용해 4개 도메인에서 실제 분석 질문에 답한 프로젝트 모음입니다.\n\n· EDA — 뉴욕 커피 매장 고객 데이터에서 구매 패턴 및 계절성 트렌드 분석\n· 분류 — 음악 취향 데이터로 정신건강 지표를 예측하는 분류 모델 구현\n· 회귀 — 차종, 연식, 주행거리, 사고 이력 등 변수 기반 중고차 가격 예측 선형 회귀 모델 개발\n· 클러스터링 — 인구통계 데이터로 고객 성격 유형 세분화 및 구매 채널 행동 패턴 분석',
         },
         tech: ['Python', 'Pandas', 'Scikit-learn', 'Matplotlib', 'Seaborn'],
         github: '',
@@ -338,8 +359,8 @@ I'm diligent, consistent, and I genuinely enjoy automating repetitive work. If s
         course: { en: 'ITIS 5166 Network-based Application Development · UNC Charlotte', ko: 'ITIS 5166 네트워크 기반 애플리케이션 개발 · UNC Charlotte' },
         period: { en: 'Nov 2023 – Dec 2023', ko: '2023년 11월 – 2023년 12월' },
         description: {
-          en: 'A budget management web application for tracking personal monthly budgets and expenses.\n\nImproved user experience through real-time expense tracking and category-based spending visualization.\n\nImplemented JWT-based user authentication, data security, and configured a Nginx-based server deployment environment.',
-          ko: '개인 사용자의 월별 예산 및 지출 내역을 관리할 수 있는 예산 관리 웹 애플리케이션입니다.\n\n실시간 지출 추적과 카테고리별 소비 데이터 시각화를 통해 사용자 경험을 개선했습니다.\n\nJWT 기반 사용자 인증, 데이터 보안 처리, 그리고 Nginx 기반 서버 배포 환경을 직접 구성했습니다.',
+          en: 'Built a full-stack budget management web application to help individuals track monthly expenses and gain clear visibility into their spending habits.\n\n· Designed real-time expense tracking and category-based spending visualization for intuitive financial insight\n· Implemented JWT-based authentication and data security for protected user accounts\n· Configured an Nginx-based server deployment environment',
+          ko: '개인 사용자가 월별 지출을 추적하고 소비 패턴을 직관적으로 파악할 수 있는 풀스택 예산 관리 웹 애플리케이션을 개발했습니다.\n\n· 실시간 지출 추적 및 카테고리별 소비 시각화로 재정 현황 파악 지원\n· JWT 기반 사용자 인증 및 데이터 보안 처리 구현\n· Nginx 기반 서버 배포 환경 직접 구성',
         },
         tech: ['AngularJS', 'Node.js', 'HTML', 'CSS', 'MySQL', 'nginx'],
         github: 'https://github.com/Eunyoungkim0/personal-budget-final',
@@ -354,8 +375,8 @@ I'm diligent, consistent, and I genuinely enjoy automating repetitive work. If s
         course: { en: 'ITSC 3155 Software Engineering · UNC Charlotte', ko: 'ITSC 3155 소프트웨어 공학 · UNC Charlotte' },
         period: { en: 'Nov 2023 – Dec 2023', ko: '2023년 11월 – 2023년 12월' },
         description: {
-          en: 'A RESTful API backend for a restaurant ordering and management system, built with FastAPI and MySQL.\n\nFeatures: menu and ingredient management, order processing with detail tracking, payment handling, promo codes, reviews, and user/guest authentication.\n\nDeveloped using a layered architecture (routers, controllers, schemas, models) with automated testing via pytest.',
-          ko: 'FastAPI와 MySQL로 구현한 레스토랑 주문·관리 시스템의 RESTful API 백엔드입니다.\n\n메뉴·재료 관리, 주문·결제 처리, 프로모션 코드, 리뷰, 사용자/게스트 인증 기능을 제공합니다.\n\n라우터·컨트롤러·스키마·모델의 계층형 아키텍처로 설계하고, pytest로 자동화 테스트를 구현했습니다.',
+          en: 'Designed and built a RESTful API backend for a restaurant ordering and management system, centralizing menu, order, and payment operations into a single structured service.\n\n· Implemented menu and ingredient management, order processing with detail tracking, and payment handling\n· Added promo codes, customer reviews, and user/guest authentication\n· Structured with a layered architecture (routers, controllers, schemas, models) and automated testing via pytest',
+          ko: '레스토랑의 메뉴, 주문, 결제를 통합 관리하기 위한 RESTful API 백엔드를 설계·구현했습니다.\n\n· 메뉴·재료 관리, 주문 상세 추적, 결제 처리 기능 구현\n· 프로모션 코드, 고객 리뷰, 사용자/게스트 인증 기능 추가\n· 라우터·컨트롤러·스키마·모델의 계층형 아키텍처 설계 및 pytest 자동화 테스트 구현',
         },
         tech: ['Python', 'FastAPI', 'MySQL', 'SQLAlchemy', 'pytest', 'uvicorn'],
         github: 'https://github.com/Eunyoungkim0/ITSC3155-FinalProject',
@@ -370,8 +391,8 @@ I'm diligent, consistent, and I genuinely enjoy automating repetitive work. If s
         course: { en: 'ITSC 4155 Software Development Projects · UNC Charlotte', ko: 'ITSC 4155 소프트웨어 개발 프로젝트 · UNC Charlotte' },
         period: { en: 'Oct 2023 – Dec 2023', ko: '2023년 10월 – 2023년 12월' },
         description: {
-          en: 'A web-based learning support platform developed to strengthen collaboration and learning communities between students and professors.\n\nDesigned role-based features (Student / Professor / TA), implementing course enrollment, note and quiz sharing, study group creation, and automatic meeting time recommendations.\n\nAlso included admin features allowing professors and TAs to monitor student progress and manage community content.',
-          ko: '학생과 교수 간 협업 및 학습 커뮤니티 강화를 목표로 개발한 웹 기반 학습 지원 플랫폼입니다.\n\n역할 기반(Student / Professor / TA) 기능을 설계했으며, 강좌 등록, 노트·퀴즈 공유, 스터디 그룹 생성, 자동 미팅 시간 추천 기능을 구현했습니다.\n\n또한 교수 및 조교가 학생 진도를 모니터링하고 커뮤니티 콘텐츠를 관리할 수 있도록 관리자 기능을 포함했습니다.',
+          en: 'Developed a web-based academic collaboration platform designed to improve the learning experience and communication between students and instructors through structured course and group management.\n\n· Implemented role-based system (Student, Professor, TA) to support different user workflows\n· Built course enrollment, note and quiz sharing, and study group creation features\n· Developed an availability-based scheduling system to automatically recommend optimal meeting times for group collaboration\n· Enabled instructors to monitor student progress, respond to questions, and manage community content',
+          ko: '학생과 교수 간 소통 및 학습 경험 향상을 목표로, 강좌·그룹 관리 기반의 웹 학습 협업 플랫폼을 개발했습니다.\n\n· 역할 기반 시스템(학생 / 교수 / 조교)을 설계하여 사용자별 워크플로우 지원\n· 강좌 등록, 노트·퀴즈 공유, 스터디 그룹 생성 기능 구현\n· 가용 시간 기반 자동 미팅 시간 추천 스케줄링 시스템 개발\n· 교수 및 조교가 학생 진도 모니터링, 질문 응답, 커뮤니티 콘텐츠 관리 가능',
         },
         tech: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'MySQL'],
         github: 'https://github.com/Eunyoungkim0/ClassPlus-Web-Application',
@@ -387,18 +408,13 @@ I'm diligent, consistent, and I genuinely enjoy automating repetitive work. If s
     items: [
 
       {
-        emoji: '🎬',
-        name: { en: 'YouTube', ko: '유튜브' },
-        description: {
-          en: 'Running a YouTube channel (@Silverstelle) with study-abroad guides and Charlotte vlogs — started because useful info was scattered everywhere, and there were almost no Koreans around to ask.',
-          ko: '유학 준비 정보가 여기저기 흩어져 있어서 한곳에 모아 영상으로 만들기 시작했습니다. NC 샬럿에 한국인이 거의 없어서 현지 생활 브이로그도 함께 올리고 있습니다. (@Silverstelle)',
-        },
-        link: 'https://www.youtube.com/@Silverstelle',
-      },
-      {
         emoji: '🍳',
         name: { en: 'Cooking', ko: '요리' },
         images: [
+          '/makgeolli_1.jpeg',
+          '/makgeolli_2.JPG',
+          '/makgeolli_3.JPG',
+          '/makgeolli_4.JPG',
           '/strawberry_1.jpeg',
           '/strawberry_2.JPG',
           '/strawberry_3.jpeg',
@@ -406,8 +422,25 @@ I'm diligent, consistent, and I genuinely enjoy automating repetitive work. If s
           '/strawberry_5.JPG',
         ],
         description: {
-          en: 'Love making things from scratch — oxtail soup means buying the oxtail; Thai Poo Pad Pong Curry means sourcing real Thai chili paste. Recently picked strawberries at a farm and made jam. Receipts below.',
-          ko: '먹고 싶은 게 생기면 직접 만들어 먹습니다. 꼬리곰탕이 먹고 싶으면 소꼬리를 사와서 끓이고, 푸팟퐁커리가 먹고 싶으면 타이칠리페이스트를 구해서 직접 만들어 먹습니다. 딸기 농장에서 딸기를 직접 캐와서 잼도 만들었어요. 증거 사진 첨부합니다.',
+          en: 'Living in Charlotte during grad school — a city with almost no Koreans — meant Korean food was hard to come by. So I started making it myself, and somewhere along the way I genuinely fell in love with cooking. If I wanted oxtail soup, I bought the oxtail. Poo Pad Pong Curry meant sourcing real Thai chili paste. I even made makgeolli from scratch with rice and nuruk when I was craving it. Recently picked strawberries at a farm and turned them into jam. Evidence below.',
+          ko: '유학 시절 한국인이 드문 동네에 살다 보니 한국 음식을 쉽게 접할 수가 없었습니다. 그래서 직접 만들어 먹기 시작했고, 그러다 요리에 재미를 붙이게 되었습니다. 꼬리곰탕이 먹고 싶으면 소꼬리를 사와서 끓이고, 푸팟퐁커리가 먹고 싶으면 타이칠리페이스트를 구해서 만들어 먹었습니다. 막걸리가 마시고 싶을 때는 쌀과 누룩을 사서 직접 담아 먹기도 했습니다. 딸기 농장에서 딸기를 직접 캐와서 잼도 만들었어요. 증거 사진 첨부합니다.',
+        },
+      },
+      {
+        emoji: '🎬',
+        name: { en: 'YouTube', ko: '유튜브' },
+        description: {
+          en: 'When I was preparing to study abroad, information was scattered everywhere — it took forever to find answers, and some questions never got answered at all. So I started collecting it all in one place and making videos, hoping to help people in the same situation. That\'s how @Silverstelle started, and it eventually grew a subscriber base. I also uploaded local life vlogs from Charlotte, NC, since there were almost no Koreans around to ask.',
+          ko: '유학을 준비하면서 필요한 정보가 여기저기 흩어져 있어 찾는 데 시간이 많이 걸렸고, 아무리 찾아도 속 시원한 답을 얻지 못하는 것들도 있었습니다. 그래서 저와 같은 상황의 사람들에게 도움이 됐으면 하는 마음으로 정보를 한 곳에 모아 영상으로 만들기 시작했고, 자연스럽게 구독자가 생겼습니다. 또 NC 샬럿에는 한국인이 거의 없었기 때문에 현지 생활 브이로그도 함께 올리게 되었습니다. (@Silverstelle)',
+        },
+        link: 'https://www.youtube.com/@Silverstelle',
+      },
+      {
+        emoji: '🐕',
+        name: { en: 'Dogs', ko: '강아지' },
+        description: {
+          en: 'I enjoy spending time with dogs — playing with them and doing simple training activities. It\'s one of the best ways for me to relieve stress and recharge.',
+          ko: '강아지와 함께 놀고 간단한 훈련 활동을 하면서 시간을 보내는 것을 좋아합니다. 스트레스를 풀고 에너지를 충전하는 저만의 방법입니다.',
         },
       },
     ],

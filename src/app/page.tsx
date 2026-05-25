@@ -29,6 +29,15 @@ export default function Home() {
         EK
         <span className="text-[#58a6ff]"> /&gt;</span>
         {" · "}Built with Next.js + Tailwind
+        {" · "}
+        <a
+          href="https://github.com/Eunyoungkim0/eunyoung-kim"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hover:text-[#58a6ff] transition-colors"
+        >
+          Source
+        </a>
       </footer>
     </>
   );

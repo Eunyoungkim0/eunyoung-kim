@@ -43,6 +43,11 @@ export default function Experience() {
                   </p>
                 </div>
               </div>
+              {'summary' in item && (item as { summary?: { en: string; ko: string } }).summary && (
+                <p className="text-[#e6edf3]/80 text-sm leading-6 mb-4 border-l-2 border-[#58a6ff]/40 pl-3 italic">
+                  {t((item as { summary: { en: string; ko: string } }).summary, lang)}
+                </p>
+              )}
               <ul className="flex flex-col gap-2 mb-4">
                 {item.bullets[lang].map((bullet, j) => (
                   <li key={j} className="flex gap-3 text-sm text-[#8b949e] leading-6">
