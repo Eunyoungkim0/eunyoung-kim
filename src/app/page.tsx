@@ -5,7 +5,6 @@ import Skills from "@/components/Skills";
 import Education from "@/components/Education";
 import Experience from "@/components/Experience";
 import Projects from "@/components/Projects";
-import GitHubActivity from "@/components/GitHubActivity";
 import Hobbies from "@/components/Hobbies";
 import CoverLetter from "@/components/CoverLetter";
 import Contact from "@/components/Contact";
@@ -18,11 +17,10 @@ export default function Home() {
         <Hero />
         <About />
         <Skills />
-        <Education />
-        <Experience />
         <Projects />
-        <GitHubActivity />
-        <Hobbies />
+        <Experience />
+        <Education />
+<Hobbies />
         <CoverLetter />
         <Contact />
       </main>

@@ -42,6 +42,12 @@ export default function About() {
             <p className="text-[#7ee787]">
               {lang === 'en' ? 'Open to opportunities ✓' : '기회 열려있음 ✓'}
             </p>
+            {lang === 'en' && (
+              <>
+                <p className="text-[#58a6ff] mt-4 mb-1">$ work_auth</p>
+                <p className="text-[#e6edf3]">Authorized to work in the U.S. without sponsorship</p>
+              </>
+            )}
           </div>
         </div>
       </div>

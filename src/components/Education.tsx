@@ -14,7 +14,7 @@ export default function Education() {
   return (
     <section ref={ref} id="education" className={`py-24 px-6 fade-in ${visible ? 'visible' : ''}`}>
       <div className="max-w-6xl mx-auto">
-        <SectionHeading label="03" title={t(e.title, lang)} />
+        <SectionHeading label="05" title={t(e.title, lang)} />
         <div className="mt-10 flex flex-col gap-6">
           {e.items.map((item, i) => (
             <div

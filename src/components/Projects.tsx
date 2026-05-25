@@ -33,7 +33,7 @@ export default function Projects() {
   return (
     <section ref={sectionRef} id="projects" className={`py-24 px-6 fade-in ${sectionVisible ? 'visible' : ''}`}>
       <div className="max-w-6xl mx-auto">
-        <SectionHeading label="05" title={t(p.title, lang)} />
+        <SectionHeading label="03" title={t(p.title, lang)} />
 
         {/* Filter tabs */}
         <div className="mt-8 flex gap-2">

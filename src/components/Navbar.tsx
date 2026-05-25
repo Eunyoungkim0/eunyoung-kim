@@ -7,9 +7,9 @@ import { content, t } from '@/data/content'
 const sections = [
   { id: 'about', label: content.nav.about },
   { id: 'skills', label: content.nav.skills },
-  { id: 'education', label: content.nav.education },
-  { id: 'experience', label: content.nav.experience },
   { id: 'projects', label: content.nav.projects },
+  { id: 'experience', label: content.nav.experience },
+  { id: 'education', label: content.nav.education },
   { id: 'hobbies', label: content.nav.hobbies },
   { id: 'coverletter', label: content.nav.coverletter },
   { id: 'contact', label: content.nav.contact },
