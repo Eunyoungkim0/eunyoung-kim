@@ -20,7 +20,16 @@ export default function Experience() {
             >
               <div className="flex flex-wrap items-start justify-between gap-3 mb-4">
                 <div>
-                  <h3 className="text-[#e6edf3] font-semibold text-lg">{item.company}</h3>
+                  <div className="flex items-center gap-2 mb-1">
+                    <h3 className="text-[#e6edf3] font-semibold text-lg">
+                      {typeof item.company === 'string' ? item.company : t(item.company, lang)}
+                    </h3>
+                    {'type' in item && item.type === 'research' && (
+                      <span className="text-xs font-mono px-2 py-0.5 rounded-full border border-[#bc8cff]/40 text-[#bc8cff]">
+                        Research
+                      </span>
+                    )}
+                  </div>
                   <p className="text-[#58a6ff] font-mono text-sm mt-0.5">
                     {t(item.role, lang)}
                   </p>

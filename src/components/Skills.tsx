@@ -12,7 +12,7 @@ export default function Skills() {
     <section id="skills" className="py-24 px-6 bg-[#161b22]/40">
       <div className="max-w-6xl mx-auto">
         <SectionHeading label="02" title={t(s.title, lang)} />
-        <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-5">
           {s.categories.map((cat) => (
             <div
               key={cat.name.en}

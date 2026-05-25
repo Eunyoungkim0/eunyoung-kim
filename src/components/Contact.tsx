@@ -15,6 +15,20 @@ export default function Contact() {
         <div className="mt-10 max-w-xl">
           <p className="text-[#8b949e] leading-8 mb-8">{t(c.subtitle, lang)}</p>
 
+          <div className="flex flex-col gap-3 mb-8 font-mono text-sm">
+            <a
+              href={`mailto:${c.email}`}
+              className="flex items-center gap-2 text-[#8b949e] hover:text-[#58a6ff] transition-colors"
+            >
+              <span className="text-[#58a6ff]">✉</span>
+              {c.email}
+            </a>
+            <p className="flex items-center gap-2 text-[#8b949e]">
+              <span className="text-[#58a6ff]">📍</span>
+              {t(c.location, lang)}
+            </p>
+          </div>
+
           <a
             href={`mailto:${c.email}`}
             className="inline-block px-8 py-3 border border-[#58a6ff] text-[#58a6ff] font-mono text-sm rounded hover:bg-[#58a6ff] hover:text-[#0d1117] transition-all font-semibold"

@@ -12,14 +12,26 @@ export default function About() {
       <div className="max-w-6xl mx-auto">
         <SectionHeading label="01" title={t(a.title, lang)} />
         <div className="mt-10 grid md:grid-cols-2 gap-12 items-start">
-          <p className="text-[#8b949e] leading-8 whitespace-pre-line text-base">
-            {t(a.bio, lang)}
-          </p>
+          <div className="flex flex-col gap-6">
+            <p className="text-[#8b949e] leading-8 whitespace-pre-line text-base">
+              {t(a.bio, lang)}
+            </p>
+            <div>
+              <img
+                src="/eunyoung_1.jpg"
+                alt="UNC Charlotte Graduation"
+                className="w-full max-w-xs rounded-lg object-cover border border-[#30363d]"
+              />
+              <p className="font-mono text-[#8b949e] text-xs mt-2">
+                {lang === 'en' ? 'UNC Charlotte Graduation · May 2024' : 'UNC Charlotte 학부 졸업 · 2024년 5월'}
+              </p>
+            </div>
+          </div>
           <div className="bg-[#161b22] border border-[#30363d] rounded-lg p-6 font-mono text-sm">
             <p className="text-[#58a6ff] mb-1">$ whoami</p>
             <p className="text-[#7ee787]">eunyoung-kim</p>
             <p className="text-[#58a6ff] mt-4 mb-1">$ location</p>
-            <p className="text-[#e6edf3]">Seoul, KR / Open to US</p>
+            <p className="text-[#e6edf3]">Seoul, KR</p>
             <p className="text-[#58a6ff] mt-4 mb-1">$ status</p>
             <p className="text-[#7ee787]">
               {lang === 'en' ? 'Open to opportunities ✓' : '기회 열려있음 ✓'}

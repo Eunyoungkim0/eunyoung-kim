@@ -54,6 +54,7 @@ export default function Projects() {
           {visible.map((item, i) => {
             const name = getName(item, lang)
             const course = 'course' in item ? t(item.course as { en: string; ko: string }, lang) : null
+            const period = 'period' in item ? t(item.period as { en: string; ko: string }, lang) : null
 
             return (
               <div
@@ -72,10 +73,18 @@ export default function Projects() {
                       >
                         {item.type === 'school' ? t(p.filterSchool, lang) : t(p.filterPersonal, lang)}
                       </span>
+                      {'team' in item && item.team && (
+                        <span className="text-xs font-mono px-2 py-0.5 rounded-full border border-[#bc8cff]/40 text-[#bc8cff]">
+                          {t(p.teamLabel, lang)}
+                        </span>
+                      )}
                     </div>
                     <h3 className="text-[#e6edf3] font-semibold text-base">{name}</h3>
                     {course && (
                       <p className="text-[#8b949e] font-mono text-xs mt-0.5">{course}</p>
+                    )}
+                    {period && (
+                      <p className="text-[#8b949e] font-mono text-xs mt-0.5">{period}</p>
                     )}
                   </div>
                   {/* folder icon */}
@@ -84,7 +93,7 @@ export default function Projects() {
                   </svg>
                 </div>
 
-                <p className="text-[#8b949e] text-sm leading-6 flex-1">
+                <p className="text-[#8b949e] text-sm leading-6 flex-1 whitespace-pre-line">
                   {t(item.description, lang)}
                 </p>
 
